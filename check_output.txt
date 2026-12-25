@@ -1,0 +1,17 @@
+[PASS] Section 5.2: every rectangle has the same four corner types, lengths linear in R,T
+[PASS] chord-arc constant of an a x b rectangle is max(2, 1+a/b), sides up to 7
+[PASS] (1.2): perimeter and corner terms cancel exactly
+[PASS-NC] an area term i*j rejected as expected
+[PASS] test weights on Z2 and S3 are strictly of positive type
+[PASS] Lemma 1 trace formula equals full enumeration: Z2 on 2x3 and 3x2, S3 on 2x2
+[PASS-NC] projecting onto gauge-invariant states inside the loop rejected as expected
+[PASS] positivity, H(0)=1 and log-convexity, exact: Z2 in 2+1 dimensions and S3 in 1+1
+[PASS-NC] log-convexity after reversing a ratio rejected as expected
+[PASS] Lemma 2: corner upper bound and two-step lower bound (2.1)
+[PASS-NC] lower-bound propagation without separate convexity rejected as expected
+[PASS] Lemma 3: |H/H(0)-1|<=1/2 and |g^(m)|<=m! r^-m, m<=5 (largest ratio 0.062)
+[PASS] one-cell quotient converges despite an O(1/a) perimeter term and an O(1/log) value error: 0.0740, 0.0469, 0.0331, 0.0258
+[PASS-NC] value error a^2(-1)^(i+j), which breaks separate spectra rejected as expected
+[PASS] Remark 1: one condition alone allows mixed derivatives Lambda and about Lambda^2
+[PASS] Theorem 1 illustration: 20442 of 60000 random families satisfy X<=1, Y=1; largest mixed derivative 1.51, against 117505 without the conditions
+ALL_CHECKS_PASSED
